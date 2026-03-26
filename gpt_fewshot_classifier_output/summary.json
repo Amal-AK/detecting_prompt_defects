@@ -1,0 +1,10 @@
+{
+  "model": "gpt-5-mini",
+  "num_shots_per_class": 1,
+  "num_shots_total": 4,
+  "n_test": 1753,
+  "n_invalid": 0,
+  "mcc": 0.2761,
+  "f1_macro": 0.4615,
+  "f1_weighted": 0.4603
+}

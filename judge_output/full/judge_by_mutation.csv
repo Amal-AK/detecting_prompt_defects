@@ -1,4 +1,0 @@
-mutation_type,n,recoverability,naturalness,semantic_preservation,lexical_compliance,formatting_compliance,underspec_compliance
-LV,2191,0.981,0.975,0.935,1.0,,
-SF,2193,0.847,0.994,0.8,,0.999,
-US,2189,0.796,0.67,0.504,,,0.869

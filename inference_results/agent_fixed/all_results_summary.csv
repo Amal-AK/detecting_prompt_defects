@@ -1,2 +1,0 @@
-Model,Dataset,Samples,SuccessExec,Pass@1_TRUE,Runnable_FALSE,SuccessExecRate,Pass@1_Rate,Runnable_FALSE_Rate
-codellama/CodeLlama-34b-Instruct-hf,./eval_agent_output/HumanEval_US_fixed_prompts.jsonl,160,152,71,81,0.95,0.444,0.506

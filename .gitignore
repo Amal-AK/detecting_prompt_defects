@@ -1,19 +1,2 @@
-# Large model files - too large for GitHub
-*.pt
-!**/best_classifier.pt
-!**/best_lora_classifier.pt
-# best_full_classifier.pt is ~5.8GB, exceeds GitHub's 2GB LFS limit - not tracked
-*.safetensors
-!finetune_deepseek_lv_apps_output/best_lora_sft/adapter_model.safetensors
-
-# Generated embeddings and labels (can be regenerated)
-**/embeddings.npy
-**/labels.npy
-
-# Python cache
-__pycache__/
-*.pyc
-.env
-lora_7b_output/
-datasets/apps/apps_easy.jsonl
-mutations/apps_LV_with_tests.jsonl
+# Full fine-tune model weights (too large for git)
+qwen_full_classifier_outputs/**/best_full_classifier.pt

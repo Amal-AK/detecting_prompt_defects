@@ -1,346 +1,0 @@
-INFO: ============================================================
-INFO: Dataset: ./eval_agent_output/HumanEval_US_fixed_prompts.jsonl
-INFO: ============================================================
-INFO: Submitting 160 prompts to gpt-5-mini ...
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: Direct calls: 10/160 done
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: Direct calls: 20/160 done
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: Direct calls: 30/160 done
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: Direct calls: 40/160 done
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: Direct calls: 50/160 done
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: Direct calls: 60/160 done
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: Direct calls: 70/160 done
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: Direct calls: 80/160 done
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: Direct calls: 90/160 done
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: Direct calls: 100/160 done
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: Direct calls: 110/160 done
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: Direct calls: 120/160 done
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: Direct calls: 130/160 done
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: Direct calls: 140/160 done
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: Direct calls: 150/160 done
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
-INFO: Direct calls: 160/160 done
-evaluating:   0%|                                       | 0/160 [00:00<?, ?it/s]HumanEval/0:   0%|                                      | 0/160 [00:00<?, ?it/s]INFO: Task HumanEval/0                     7/7  [OK]
-HumanEval/1:   0%|                                      | 0/160 [00:00<?, ?it/s]INFO: Task HumanEval/1                     4/4  [OK]
-HumanEval/2:   0%|                                      | 0/160 [00:00<?, ?it/s]INFO: Task HumanEval/2                     3/3  [OK]
-HumanEval/3:   0%|                                      | 0/160 [00:00<?, ?it/s]INFO: Task HumanEval/3                     6/6  [OK]
-HumanEval/4:   0%|                                      | 0/160 [00:00<?, ?it/s]INFO: Task HumanEval/4                     3/3  [OK]
-HumanEval/5:   0%|                                      | 0/160 [00:00<?, ?it/s]INFO: Task HumanEval/5                     3/3  [OK]
-HumanEval/6:   0%|                                      | 0/160 [00:00<?, ?it/s]INFO: Task HumanEval/6                     3/3  [OK]
-HumanEval/7:   0%|                                      | 0/160 [00:00<?, ?it/s]INFO: Task HumanEval/7                     4/4  [OK]
-HumanEval/8:   0%|                                      | 0/160 [00:00<?, ?it/s]INFO: Task HumanEval/8                     5/5  [OK]
-HumanEval/9:   0%|                                      | 0/160 [00:00<?, ?it/s]INFO: Task HumanEval/9                     0/4  [ERROR: ValueError: Input list must not be empty]
-HumanEval/10:   0%|                                     | 0/160 [00:00<?, ?it/s]INFO: Task HumanEval/10                    5/5  [OK]
-HumanEval/11:   0%|                                     | 0/160 [00:00<?, ?it/s]INFO: Task HumanEval/11                    3/3  [OK]
-HumanEval/12:   0%|                                     | 0/160 [00:00<?, ?it/s]INFO: Task HumanEval/12                    0/3  [OK]
-HumanEval/13:   0%|                                     | 0/160 [00:00<?, ?it/s]INFO: Task HumanEval/13                    4/4  [OK]
-HumanEval/13:   9%|██▎                        | 14/160 [00:00<00:01, 131.19it/s]HumanEval/14:   9%|██▎                        | 14/160 [00:00<00:01, 131.19it/s]INFO: Task HumanEval/14                    3/3  [OK]
-HumanEval/15:   9%|██▎                        | 14/160 [00:00<00:01, 131.19it/s]INFO: Task HumanEval/15                    3/3  [OK]
-HumanEval/16:   9%|██▎                        | 14/160 [00:00<00:01, 131.19it/s]INFO: Task HumanEval/16                    5/5  [OK]
-HumanEval/17:   9%|██▎                        | 14/160 [00:00<00:01, 131.19it/s]INFO: Task HumanEval/17                    5/5  [OK]
-HumanEval/18:   9%|██▎                        | 14/160 [00:00<00:01, 131.19it/s]INFO: Task HumanEval/18                    4/4  [OK]
-HumanEval/19:   9%|██▎                        | 14/160 [00:00<00:01, 131.19it/s]INFO: Task HumanEval/19                    5/5  [OK]
-HumanEval/20:   9%|██▎                        | 14/160 [00:00<00:01, 131.19it/s]INFO: Task HumanEval/20                    5/5  [OK]
-HumanEval/21:   9%|██▎                        | 14/160 [00:00<00:01, 131.19it/s]INFO: Task HumanEval/21                    5/5  [OK]
-HumanEval/22:   9%|██▎                        | 14/160 [00:00<00:01, 131.19it/s]INFO: Task HumanEval/22                    3/3  [OK]
-HumanEval/24:   9%|██▎                        | 14/160 [00:00<00:01, 131.19it/s]INFO: Task HumanEval/24                    5/5  [OK]
-HumanEval/25:   9%|██▎                        | 14/160 [00:00<00:01, 131.19it/s]INFO: Task HumanEval/25                    8/8  [OK]
-HumanEval/26:   9%|██▎                        | 14/160 [00:00<00:01, 131.19it/s]INFO: Task HumanEval/26                    3/3  [OK]
-HumanEval/27:   9%|██▎                        | 14/160 [00:00<00:01, 131.19it/s]INFO: Task HumanEval/27                    3/3  [OK]
-HumanEval/28:   9%|██▎                        | 14/160 [00:00<00:01, 131.19it/s]INFO: Task HumanEval/28                    3/3  [OK]
-HumanEval/28:  18%|████▋                      | 28/160 [00:00<00:00, 135.01it/s]HumanEval/29:  18%|████▋                      | 28/160 [00:00<00:00, 135.01it/s]INFO: Task HumanEval/29                    2/2  [OK]
-HumanEval/30:  18%|████▋                      | 28/160 [00:00<00:00, 135.01it/s]INFO: Task HumanEval/30                    4/4  [OK]
-HumanEval/31:  18%|████▋                      | 28/160 [00:00<00:00, 135.01it/s]INFO: Task HumanEval/31                    13/13  [OK]
-HumanEval/32:  18%|████▋                      | 28/160 [00:00<00:00, 135.01it/s]INFO: Task HumanEval/32                    0/1  [Function not found]
-HumanEval/33:  18%|████▋                      | 28/160 [00:00<00:00, 135.01it/s]INFO: Task HumanEval/33                    7/7  [OK]
-HumanEval/34:  18%|████▋                      | 28/160 [00:00<00:00, 135.01it/s]INFO: Task HumanEval/34                    1/1  [OK]
-HumanEval/35:  18%|████▋                      | 28/160 [00:00<00:00, 135.01it/s]INFO: Task HumanEval/35                    2/2  [OK]
-HumanEval/36:  18%|████▋                      | 28/160 [00:00<00:00, 135.01it/s]INFO: Task HumanEval/36                    0/8  [OK]
-HumanEval/37:  18%|████▋                      | 28/160 [00:00<00:00, 135.01it/s]INFO: Task HumanEval/37                    3/3  [OK]
-HumanEval/38:  18%|████▋                      | 28/160 [00:00<00:00, 135.01it/s]INFO: Task HumanEval/38                    0/1  [OK]
-HumanEval/39:  18%|████▋                      | 28/160 [00:00<00:00, 135.01it/s]INFO: Task HumanEval/39                    10/10  [OK]
-HumanEval/40:  18%|████▋                      | 28/160 [00:00<00:00, 135.01it/s]INFO: Task HumanEval/40                    9/9  [OK]
-HumanEval/41:  18%|████▋                      | 28/160 [00:00<00:00, 135.01it/s]INFO: Task HumanEval/41                    0/5  [OK]
-HumanEval/42:  18%|████▋                      | 28/160 [00:00<00:00, 135.01it/s]INFO: Task HumanEval/42                    3/3  [OK]
-HumanEval/42:  26%|███████                    | 42/160 [00:00<00:00, 130.87it/s]HumanEval/43:  26%|███████                    | 42/160 [00:00<00:00, 130.87it/s]INFO: Task HumanEval/43                    9/9  [OK]
-HumanEval/44:  26%|███████                    | 42/160 [00:00<00:00, 130.87it/s]INFO: Task HumanEval/44                    7/7  [OK]
-HumanEval/46:  26%|███████                    | 42/160 [00:00<00:00, 130.87it/s]INFO: Task HumanEval/46                    4/4  [OK]
-HumanEval/47:  26%|███████                    | 42/160 [00:00<00:00, 130.87it/s]INFO: Task HumanEval/47                    5/5  [OK]
-HumanEval/49:  26%|███████                    | 42/160 [00:00<00:00, 130.87it/s]INFO: Task HumanEval/49                    7/7  [OK]
-HumanEval/50:  26%|███████                    | 42/160 [00:00<00:00, 130.87it/s]INFO: Task HumanEval/50                    0/1  [OK]
-HumanEval/51:  26%|███████                    | 42/160 [00:00<00:00, 130.87it/s]INFO: Task HumanEval/51                    7/7  [OK]
-HumanEval/52:  26%|███████                    | 42/160 [00:00<00:00, 130.87it/s]INFO: Task HumanEval/52                    6/6  [OK]
-HumanEval/54:  26%|███████                    | 42/160 [00:00<00:00, 130.87it/s]INFO: Task HumanEval/54                    7/7  [OK]
-HumanEval/55:  26%|███████                    | 42/160 [00:00<00:00, 130.87it/s]INFO: Task HumanEval/55                    5/5  [OK]
-HumanEval/56:  26%|███████                    | 42/160 [00:00<00:00, 130.87it/s]INFO: Task HumanEval/56                    12/12  [OK]
-HumanEval/57:  26%|███████                    | 42/160 [00:00<00:00, 130.87it/s]INFO: Task HumanEval/57                    8/8  [OK]
-HumanEval/58:  26%|███████                    | 42/160 [00:00<00:00, 130.87it/s]INFO: Task HumanEval/58                    4/4  [OK]
-HumanEval/59:  26%|███████                    | 42/160 [00:00<00:00, 130.87it/s]INFO: Task HumanEval/59                    5/5  [OK]
-HumanEval/59:  35%|█████████▍                 | 56/160 [00:00<00:00, 132.97it/s]HumanEval/60:  35%|█████████▍                 | 56/160 [00:00<00:00, 132.97it/s]INFO: Task HumanEval/60                    5/5  [OK]
-HumanEval/61:  35%|█████████▍                 | 56/160 [00:00<00:00, 132.97it/s]INFO: Task HumanEval/61                    12/12  [OK]
-HumanEval/62:  35%|█████████▍                 | 56/160 [00:00<00:00, 132.97it/s]INFO: Task HumanEval/62                    0/5  [ERROR: ValueError: xs must have at least two elements]
-HumanEval/63:  35%|█████████▍                 | 56/160 [00:00<00:00, 132.97it/s]INFO: Task HumanEval/63                    7/7  [OK]
-HumanEval/64:  35%|█████████▍                 | 56/160 [00:00<00:00, 132.97it/s]INFO: Task HumanEval/64                    0/8  [OK]
-HumanEval/65:  35%|█████████▍                 | 56/160 [00:00<00:00, 132.97it/s]INFO: Task HumanEval/65                    0/5  [OK]
-HumanEval/66:  35%|█████████▍                 | 56/160 [00:00<00:00, 132.97it/s]INFO: Task HumanEval/66                    10/10  [OK]
-HumanEval/67:  35%|█████████▍                 | 56/160 [00:00<00:00, 132.97it/s]INFO: Task HumanEval/67                    7/7  [OK]
-HumanEval/68:  35%|█████████▍                 | 56/160 [00:00<00:00, 132.97it/s]INFO: Task HumanEval/68                    10/10  [OK]
-HumanEval/69:  35%|█████████▍                 | 56/160 [00:00<00:00, 132.97it/s]INFO: Task HumanEval/69                    25/25  [OK]
-HumanEval/70:  35%|█████████▍                 | 56/160 [00:00<00:00, 132.97it/s]INFO: Task HumanEval/70                    10/10  [OK]
-HumanEval/71:  35%|█████████▍                 | 56/160 [00:00<00:00, 132.97it/s]INFO: Task HumanEval/71                    0/9  [OK]
-HumanEval/72:  35%|█████████▍                 | 56/160 [00:00<00:00, 132.97it/s]INFO: Task HumanEval/72                    6/6  [OK]
-HumanEval/73:  35%|█████████▍                 | 56/160 [00:00<00:00, 132.97it/s]INFO: Task HumanEval/73                    8/8  [OK]
-HumanEval/73:  44%|███████████▊               | 70/160 [00:00<00:00, 130.53it/s]HumanEval/74:  44%|███████████▊               | 70/160 [00:00<00:00, 130.53it/s]INFO: Task HumanEval/74                    0/11  [OK]
-HumanEval/75:  44%|███████████▊               | 70/160 [00:00<00:00, 130.53it/s]INFO: Task HumanEval/75                    10/10  [OK]
-HumanEval/76:  44%|███████████▊               | 70/160 [00:00<00:00, 130.53it/s]INFO: Task HumanEval/76                    0/10  [OK]
-HumanEval/77:  44%|███████████▊               | 70/160 [00:00<00:00, 130.53it/s]INFO: Task HumanEval/77                    8/8  [OK]
-HumanEval/78:  44%|███████████▊               | 70/160 [00:00<00:00, 130.53it/s]INFO: Task HumanEval/78                    7/7  [OK]
-HumanEval/79:  44%|███████████▊               | 70/160 [00:00<00:00, 130.53it/s]INFO: Task HumanEval/79                    5/5  [OK]
-HumanEval/80:  44%|███████████▊               | 70/160 [00:00<00:00, 130.53it/s]INFO: Task HumanEval/80                    8/8  [OK]
-HumanEval/81:  44%|███████████▊               | 70/160 [00:00<00:00, 130.53it/s]INFO: Task HumanEval/81                    0/7  [OK]
-HumanEval/82:  44%|███████████▊               | 70/160 [00:00<00:00, 130.53it/s]INFO: Task HumanEval/82                    16/16  [OK]
-HumanEval/83:  44%|███████████▊               | 70/160 [00:00<00:00, 130.53it/s]INFO: Task HumanEval/83                    7/7  [OK]
-HumanEval/84:  44%|███████████▊               | 70/160 [00:00<00:00, 130.53it/s]INFO: Task HumanEval/84                    7/7  [OK]
-HumanEval/85:  44%|███████████▊               | 70/160 [00:00<00:00, 130.53it/s]INFO: Task HumanEval/85                    4/4  [OK]
-HumanEval/86:  44%|███████████▊               | 70/160 [00:00<00:00, 130.53it/s]INFO: Task HumanEval/86                    0/8  [Function not found]
-HumanEval/87:  44%|███████████▊               | 70/160 [00:00<00:00, 130.53it/s]INFO: Task HumanEval/87                    0/7  [OK]
-HumanEval/87:  52%|██████████████▏            | 84/160 [00:00<00:00, 132.67it/s]HumanEval/88:  52%|██████████████▏            | 84/160 [00:00<00:00, 132.67it/s]INFO: Task HumanEval/88                    9/9  [OK]
-HumanEval/89:  52%|██████████████▏            | 84/160 [00:00<00:00, 132.67it/s]INFO: Task HumanEval/89                    8/8  [OK]
-HumanEval/90:  52%|██████████████▏            | 84/160 [00:00<00:00, 132.67it/s]INFO: Task HumanEval/90                    8/8  [OK]
-HumanEval/91:  52%|██████████████▏            | 84/160 [00:00<00:00, 132.67it/s]INFO: Task HumanEval/91                    7/7  [OK]
-HumanEval/92:  52%|██████████████▏            | 84/160 [00:00<00:00, 132.67it/s]INFO: Task HumanEval/92                    10/10  [OK]
-HumanEval/93:  52%|██████████████▏            | 84/160 [00:00<00:00, 132.67it/s]INFO: Task HumanEval/93                    5/5  [OK]
-HumanEval/94:  52%|██████████████▏            | 84/160 [00:00<00:00, 132.67it/s]INFO: Task HumanEval/94                    9/9  [OK]
-HumanEval/95:  52%|██████████████▏            | 84/160 [00:00<00:00, 132.67it/s]INFO: Task HumanEval/95                    0/7  [OK]
-HumanEval/96:  52%|██████████████▏            | 84/160 [00:00<00:00, 132.67it/s]INFO: Task HumanEval/96                    10/10  [OK]
-HumanEval/97:  52%|██████████████▏            | 84/160 [00:00<00:00, 132.67it/s]INFO: Task HumanEval/97                    8/8  [OK]
-HumanEval/98:  52%|██████████████▏            | 84/160 [00:00<00:00, 132.67it/s]INFO: Task HumanEval/98                    0/8  [OK]
-HumanEval/99:  52%|██████████████▏            | 84/160 [00:00<00:00, 132.67it/s]INFO: Task HumanEval/99                    5/5  [OK]
-HumanEval/100:  52%|█████████████▋            | 84/160 [00:00<00:00, 132.67it/s]INFO: Task HumanEval/100                   6/6  [OK]
-HumanEval/101:  52%|█████████████▋            | 84/160 [00:00<00:00, 132.67it/s]INFO: Task HumanEval/101                   8/8  [OK]
-HumanEval/102:  52%|█████████████▋            | 84/160 [00:00<00:00, 132.67it/s]INFO: Task HumanEval/102                   8/8  [OK]
-HumanEval/102:  62%|████████████████          | 99/160 [00:00<00:00, 136.63it/s]HumanEval/103:  62%|████████████████          | 99/160 [00:00<00:00, 136.63it/s]INFO: Task HumanEval/103                   12/12  [OK]
-HumanEval/104:  62%|████████████████          | 99/160 [00:00<00:00, 136.63it/s]INFO: Task HumanEval/104                   5/5  [OK]
-HumanEval/105:  62%|████████████████          | 99/160 [00:00<00:00, 136.63it/s]INFO: Task HumanEval/105                   7/7  [OK]
-HumanEval/106:  62%|████████████████          | 99/160 [00:00<00:00, 136.63it/s]INFO: Task HumanEval/106                   4/4  [OK]
-HumanEval/107:  62%|████████████████          | 99/160 [00:00<00:00, 136.63it/s]INFO: Task HumanEval/107                   0/8  [Function not found]
-HumanEval/108:  62%|████████████████          | 99/160 [00:00<00:00, 136.63it/s]INFO: Task HumanEval/108                   0/9  [OK]
-HumanEval/109:  62%|████████████████          | 99/160 [00:00<00:00, 136.63it/s]INFO: Task HumanEval/109                   5/5  [OK]
-HumanEval/110:  62%|████████████████          | 99/160 [00:00<00:00, 136.63it/s]INFO: Task HumanEval/110                   7/7  [OK]
-HumanEval/111:  62%|████████████████          | 99/160 [00:00<00:00, 136.63it/s]INFO: Task HumanEval/111                   8/8  [OK]
-HumanEval/112:  62%|████████████████          | 99/160 [00:00<00:00, 136.63it/s]INFO: Task HumanEval/112                   9/9  [OK]
-HumanEval/113:  62%|████████████████          | 99/160 [00:00<00:00, 136.63it/s]INFO: Task HumanEval/113                   0/4  [OK]
-HumanEval/114:  62%|████████████████          | 99/160 [00:00<00:00, 136.63it/s]INFO: Task HumanEval/114                   12/12  [OK]
-HumanEval/115:  62%|████████████████          | 99/160 [00:00<00:00, 136.63it/s]INFO: Task HumanEval/115                   7/7  [OK]
-HumanEval/116:  62%|████████████████          | 99/160 [00:00<00:00, 136.63it/s]INFO: Task HumanEval/116                   0/10  [Function not found]
-HumanEval/116:  71%|█████████████████▋       | 113/160 [00:00<00:00, 132.29it/s]HumanEval/117:  71%|█████████████████▋       | 113/160 [00:00<00:00, 132.29it/s]INFO: Task HumanEval/117                   7/7  [OK]
-HumanEval/118:  71%|█████████████████▋       | 113/160 [00:00<00:00, 132.29it/s]INFO: Task HumanEval/118                   14/14  [OK]
-HumanEval/119:  71%|█████████████████▋       | 113/160 [00:00<00:00, 132.29it/s]INFO: Task HumanEval/119                   12/12  [OK]
-HumanEval/120:  71%|█████████████████▋       | 113/160 [00:00<00:00, 132.29it/s]INFO: Task HumanEval/120                   11/11  [OK]
-HumanEval/121:  71%|█████████████████▋       | 113/160 [00:00<00:00, 132.29it/s]INFO: Task HumanEval/121                   7/7  [OK]
-HumanEval/122:  71%|█████████████████▋       | 113/160 [00:00<00:00, 132.29it/s]INFO: Task HumanEval/122                   5/5  [OK]
-HumanEval/123:  71%|█████████████████▋       | 113/160 [00:00<00:00, 132.29it/s]INFO: Task HumanEval/123                   4/4  [OK]
-HumanEval/124:  71%|█████████████████▋       | 113/160 [00:00<00:00, 132.29it/s]INFO: Task HumanEval/124                   16/16  [OK]
-HumanEval/125:  71%|█████████████████▋       | 113/160 [00:00<00:00, 132.29it/s]INFO: Task HumanEval/125                   0/8  [OK]
-HumanEval/126:  71%|█████████████████▋       | 113/160 [00:00<00:00, 132.29it/s]INFO: Task HumanEval/126                   13/13  [OK]
-HumanEval/127:  71%|█████████████████▋       | 113/160 [00:00<00:00, 132.29it/s]INFO: Task HumanEval/127                   0/8  [OK]
-HumanEval/128:  71%|█████████████████▋       | 113/160 [00:00<00:00, 132.29it/s]INFO: Task HumanEval/128                   10/10  [OK]
-HumanEval/129:  71%|█████████████████▋       | 113/160 [00:00<00:00, 132.29it/s]INFO: Task HumanEval/129                   0/11  [Function not found]
-HumanEval/130:  71%|█████████████████▋       | 113/160 [00:00<00:00, 132.29it/s]INFO: Task HumanEval/130                   10/10  [OK]
-HumanEval/130:  79%|███████████████████▊     | 127/160 [00:00<00:00, 130.76it/s]HumanEval/131:  79%|███████████████████▊     | 127/160 [00:00<00:00, 130.76it/s]INFO: Task HumanEval/131                   7/7  [OK]
-HumanEval/132:  79%|███████████████████▊     | 127/160 [00:00<00:00, 130.76it/s]INFO: Task HumanEval/132                   0/14  [Function not found]
-HumanEval/133:  79%|███████████████████▊     | 127/160 [00:00<00:00, 130.76it/s]INFO: Task HumanEval/133                   0/12  [OK]
-HumanEval/134:  79%|███████████████████▊     | 127/160 [00:00<00:00, 130.76it/s]INFO: Task HumanEval/134                   11/11  [OK]
-HumanEval/135:  79%|███████████████████▊     | 127/160 [00:00<00:00, 130.76it/s]INFO: Task HumanEval/135                   0/5  [OK]
-HumanEval/136:  79%|███████████████████▊     | 127/160 [00:00<00:00, 130.76it/s]INFO: Task HumanEval/136                   12/12  [OK]
-HumanEval/137:  79%|███████████████████▊     | 127/160 [00:01<00:00, 130.76it/s]INFO: Task HumanEval/137                   0/9  [Function not found]
-HumanEval/138:  79%|███████████████████▊     | 127/160 [00:01<00:00, 130.76it/s]INFO: Task HumanEval/138                   8/8  [OK]
-HumanEval/139:  79%|███████████████████▊     | 127/160 [00:01<00:00, 130.76it/s]INFO: Task HumanEval/139                   4/4  [OK]
-HumanEval/140:  79%|███████████████████▊     | 127/160 [00:01<00:00, 130.76it/s]INFO: Task HumanEval/140                   0/5  [Function not found]
-HumanEval/141:  79%|███████████████████▊     | 127/160 [00:01<00:00, 130.76it/s]INFO: Task HumanEval/141                   26/26  [OK]
-HumanEval/142:  79%|███████████████████▊     | 127/160 [00:01<00:00, 130.76it/s]INFO: Task HumanEval/142                   0/11  [OK]
-HumanEval/143:  79%|███████████████████▊     | 127/160 [00:01<00:00, 130.76it/s]INFO: Task HumanEval/143                   7/7  [OK]
-HumanEval/144:  79%|███████████████████▊     | 127/160 [00:01<00:00, 130.76it/s]INFO: Task HumanEval/144                   13/13  [OK]
-HumanEval/144:  88%|██████████████████████   | 141/160 [00:01<00:00, 127.93it/s]HumanEval/145:  88%|██████████████████████   | 141/160 [00:01<00:00, 127.93it/s]INFO: Task HumanEval/145                   0/7  [Function not found]
-HumanEval/146:  88%|██████████████████████   | 141/160 [00:01<00:00, 127.93it/s]INFO: Task HumanEval/146                   0/7  [OK]
-HumanEval/147:  88%|██████████████████████   | 141/160 [00:01<00:00, 127.93it/s]INFO: Task HumanEval/147                   4/4  [OK]
-HumanEval/148:  88%|██████████████████████   | 141/160 [00:01<00:00, 127.93it/s]INFO: Task HumanEval/148                   7/7  [OK]
-HumanEval/149:  88%|██████████████████████   | 141/160 [00:01<00:00, 127.93it/s]INFO: Task HumanEval/149                   7/7  [OK]
-HumanEval/150:  88%|██████████████████████   | 141/160 [00:01<00:00, 127.93it/s]INFO: Task HumanEval/150                   10/10  [OK]
-HumanEval/151:  88%|██████████████████████   | 141/160 [00:01<00:00, 127.93it/s]INFO: Task HumanEval/151                   7/7  [OK]
-HumanEval/152:  88%|██████████████████████   | 141/160 [00:01<00:00, 127.93it/s]INFO: Task HumanEval/152                   5/5  [OK]
-HumanEval/153:  88%|██████████████████████   | 141/160 [00:01<00:00, 127.93it/s]INFO: Task HumanEval/153                   9/9  [OK]
-HumanEval/154:  88%|██████████████████████   | 141/160 [00:01<00:00, 127.93it/s]INFO: Task HumanEval/154                   0/6  [OK]
-HumanEval/155:  88%|██████████████████████   | 141/160 [00:01<00:00, 127.93it/s]INFO: Task HumanEval/155                   9/9  [OK]
-HumanEval/156:  88%|██████████████████████   | 141/160 [00:01<00:00, 127.93it/s]INFO: Task HumanEval/156                   15/15  [OK]
-HumanEval/157:  88%|██████████████████████   | 141/160 [00:01<00:00, 127.93it/s]INFO: Task HumanEval/157                   11/11  [OK]
-HumanEval/157:  96%|████████████████████████ | 154/160 [00:01<00:00, 126.58it/s]HumanEval/158:  96%|████████████████████████ | 154/160 [00:01<00:00, 126.58it/s]INFO: Task HumanEval/158                   10/10  [OK]
-HumanEval/159:  96%|████████████████████████ | 154/160 [00:01<00:00, 126.58it/s]INFO: Task HumanEval/159                   8/8  [OK]
-HumanEval/160:  96%|████████████████████████ | 154/160 [00:01<00:00, 126.58it/s]INFO: Task HumanEval/160                   4/4  [OK]
-HumanEval/161:  96%|████████████████████████ | 154/160 [00:01<00:00, 126.58it/s]INFO: Task HumanEval/161                   0/8  [OK]
-HumanEval/162:  96%|████████████████████████ | 154/160 [00:01<00:00, 126.58it/s]INFO: Task HumanEval/162                   0/5  [OK]
-HumanEval/163:  96%|████████████████████████ | 154/160 [00:01<00:00, 126.58it/s]INFO: Task HumanEval/163                   5/5  [OK]
-HumanEval/163: 100%|█████████████████████████| 160/160 [00:01<00:00, 130.03it/s]
-INFO: Summary: {'Model': 'gpt-5-mini', 'Dataset': './eval_agent_output/HumanEval_US_fixed_prompts.jsonl', 'Samples': 160, 'SuccessExec': 149, 'Pass@1_TRUE': 124, 'Runnable_FALSE': 25, 'SuccessExecRate': 0.931, 'Pass@1_Rate': 0.775, 'Runnable_FALSE_Rate': 0.156}
-INFO: Combined summary saved.
-
-     Model                                              Dataset  Samples  SuccessExec  Pass@1_TRUE  Runnable_FALSE  SuccessExecRate  Pass@1_Rate  Runnable_FALSE_Rate
-gpt-5-mini ./eval_agent_output/HumanEval_US_fixed_prompts.jsonl      160          149          124              25            0.931        0.775                0.156
