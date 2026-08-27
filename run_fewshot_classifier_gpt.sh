@@ -3,11 +3,10 @@ set -eu
 
 NUM_SHOTS=${1:-1}   # examples per class; default 1 (= 4 total)
 
-OUTPUT_DIR=./gpt_fewshot_classifier_output
-LOG_DIR=./logs
-mkdir -p "$OUTPUT_DIR" "$LOG_DIR"
+OUTPUT_DIR=./inference_results/api_classifier_results/few_shot/gpt
+mkdir -p "$OUTPUT_DIR"
 
-LOG="$LOG_DIR/gpt_fewshot_classifier_$(date +%Y%m%d_%H%M%S).log"
+LOG="$OUTPUT_DIR/run_$(date +%Y%m%d_%H%M%S).log"
 
 echo "Starting GPT-5-mini few-shot classifier (online mode, ${NUM_SHOTS} shot(s) per class)..."
 echo "Log: $LOG"

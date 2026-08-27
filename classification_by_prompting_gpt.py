@@ -2,8 +2,9 @@
 """
 Zero-shot 4-class prompt classifier using GPT-5-mini via OpenAI Batch API.
 
-Reproduces the exact test split from train_lora_classifier.py (seed=42, val_split=0.2)
-and classifies each prompt as LV / SF / US / CLEAN.
+Uses the same problem-disjoint test split as the trainable classifiers
+(data_split.py, seed=42, val_split=0.2) so RQ2 numbers are comparable across
+all methods, and classifies each prompt as LV / SF / US / CLEAN.
 
 Two modes:
   --mode batch   (default): submit all requests via OpenAI Batch API (async, ~50% cheaper)
@@ -35,6 +36,9 @@ from sklearn.metrics import (
 )
 from tqdm import tqdm
 
+from data_split import load_all_data_grouped, problem_disjoint_split
+from load_env import load_dotenv_if_present
+
 # ── Labels (must match train_lora_classifier.py exactly) ─────────────────────
 
 LABEL2ID = {"LV": 0, "SF": 1, "US": 2, "CLEAN": 3}
@@ -56,78 +60,6 @@ Reply with ONLY the label: LV, SF, US, or CLEAN. No explanation.
 
 USER_TEMPLATE = "Classify the following coding problem prompt:\n\n{prompt}"
 
-# ── Data loading (identical to train_lora_classifier.py) ─────────────────────
-
-
-def load_mutated(path: str, label: str) -> List[Tuple[str, int]]:
-    records = []
-    with open(path) as f:
-        for line in f:
-            line = line.strip()
-            if not line:
-                continue
-            obj = json.loads(line)
-            if not obj.get("applicable", True):
-                continue
-            text = obj.get("mutated_prompt", "").strip()
-            if text:
-                records.append((text, LABEL2ID[label]))
-    return records
-
-
-def load_clean(path: str, text_field: str) -> List[Tuple[str, int]]:
-    records = []
-    with open(path) as f:
-        for line in f:
-            line = line.strip()
-            if not line:
-                continue
-            obj = json.loads(line)
-            text = obj.get(text_field, "").strip()
-            if text:
-                records.append((text, LABEL2ID["CLEAN"]))
-    return records
-
-
-def load_all_data(data_dir: str) -> List[Tuple[str, int]]:
-    data_dir = Path(data_dir)
-    all_records: List[Tuple[str, int]] = []
-
-    mutation_files = [
-        (data_dir / "mutations/humanEval_lv_with_tests.jsonl",     "LV"),
-        (data_dir / "mutations/humanEval_SF_with_tests.jsonl",     "SF"),
-        (data_dir / "mutations/HumanEval_US_with_tests.jsonl",     "US"),
-        (data_dir / "mutations/mbpp_LV_with_tests.jsonl",          "LV"),
-        (data_dir / "mutations/mbpp_SF_with_tests.jsonl",          "SF"),
-        (data_dir / "mutations/mbpp_US_with_tests.jsonl",          "US"),
-        (data_dir / "mutations/livecodebench_LV_with_tests.jsonl", "LV"),
-        (data_dir / "mutations/livecodebench_SF_with_tests.jsonl", "SF"),
-        (data_dir / "mutations/livecodebench_US_with_tests.jsonl", "US"),
-    ]
-
-    for path, label in mutation_files:
-        if path.exists():
-            records = load_mutated(str(path), label)
-            print(f"  {path.name}: {len(records):5d} {label}")
-            all_records.extend(records)
-        else:
-            print(f"  {path.name}: not found, skipping")
-
-    clean_files = [
-        (data_dir / "datasets/humanEval/HumanEval.jsonl",                "prompt"),
-        (data_dir / "datasets/mbpp/mbpp.jsonl",                          "text"),
-        (data_dir / "datasets/livecodebench/livecodebench_public.jsonl", "prompt"),
-    ]
-
-    for path, field in clean_files:
-        if path.exists():
-            records = load_clean(str(path), field)
-            print(f"  {path.name}: {len(records):5d} CLEAN")
-            all_records.extend(records)
-        else:
-            print(f"  {path.name}: not found, skipping")
-
-    return all_records
 
 
 # ── Request helpers ───────────────────────────────────────────────────────────
@@ -348,7 +280,7 @@ def evaluate(val_records: List[Tuple[str, int]], results: dict[int, str], model:
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--data_dir",    default=".",                       help="Root dir containing JSONL files")
-    parser.add_argument("--output_dir",  default="./gpt_classifier_output", help="Where to save results")
+    parser.add_argument("--output_dir",  default="./inference_results/api_classifier_results/zero_shot/gpt", help="Where to save results")
     parser.add_argument("--model",       default="gpt-5-mini",              help="OpenAI model name")
     parser.add_argument("--mode",        default="batch", choices=["batch", "online"],
                         help="'batch' uses OpenAI Batch API (cheap, async); 'online' uses parallel chat completions")
@@ -360,6 +292,7 @@ def main():
                         help="Resume an existing batch job by ID (batch mode only; skips submission)")
     args = parser.parse_args()
 
+    load_dotenv_if_present()
     api_key = os.environ.get("OPENAI_API_KEY")
     if not api_key:
         raise SystemExit("ERROR: OPENAI_API_KEY environment variable not set.")
@@ -368,17 +301,14 @@ def main():
     output_dir = Path(args.output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    # ── Reproduce exact test split ────────────────────────────────────────────
+    # ── Problem-disjoint test split (same as trainable classifiers) ──────────
     print("\nLoading data...")
-    all_records = load_all_data(args.data_dir)
+    all_records_meta = load_all_data_grouped(args.data_dir)
 
     random.seed(args.seed)
     np.random.seed(args.seed)
-    random.shuffle(all_records)
-
-    n_val = int(len(all_records) * args.val_split)
-    val_records = all_records[:n_val]
-    print(f"\nTotal: {len(all_records)}  |  Test split (first {args.val_split*100:.0f}%): {len(val_records)}")
+    _, val_records, _, _ = problem_disjoint_split(all_records_meta, args.val_split, args.seed)
+    print(f"\nTotal: {len(all_records_meta)}  |  Test split (problem-disjoint): {len(val_records)}")
     dist = Counter(ID2LABEL[label] for _, label in val_records)
     print("Test set distribution: " + "  ".join(f"{k}={dist[k]}" for k in ["LV", "SF", "US", "CLEAN"]))
 

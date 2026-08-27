@@ -13,10 +13,8 @@ Usage:
 """
 
 import argparse
-import json
 import os
 import random
-from pathlib import Path
 from typing import List, Tuple
 
 import numpy as np
@@ -29,6 +27,8 @@ from tqdm import tqdm
 from sklearn.manifold import TSNE
 from sklearn.decomposition import PCA
 import matplotlib.pyplot as plt
+
+from data_split import load_all_data_grouped, problem_disjoint_split
 
 # ── Labels ────────────────────────────────────────────────────────────────────
 
@@ -60,81 +60,6 @@ class FullPromptClassifier(nn.Module):
     def forward(self, input_ids: torch.Tensor, attention_mask: torch.Tensor) -> torch.Tensor:
         embeddings = self.get_embeddings(input_ids, attention_mask)
         return self.head(self.dropout(embeddings))
-
-
-# ── Data loading ──────────────────────────────────────────────────────────────
-
-def load_mutated(path: str, label: str) -> List[Tuple[str, int]]:
-    """Load a *_with_tests.jsonl mutation file, filtering applicable=False."""
-    records = []
-    with open(path) as f:
-        for line in f:
-            line = line.strip()
-            if not line:
-                continue
-            obj = json.loads(line)
-            if not obj.get("applicable", True):
-                continue
-            text = obj.get("mutated_prompt", "").strip()
-            if text:
-                records.append((text, LABEL2ID[label]))
-    return records
-
-
-def load_clean(path: str, text_field: str) -> List[Tuple[str, int]]:
-    """Load original prompts from a dataset file as CLEAN class."""
-    records = []
-    with open(path) as f:
-        for line in f:
-            line = line.strip()
-            if not line:
-                continue
-            obj = json.loads(line)
-            text = obj.get(text_field, "").strip()
-            if text:
-                records.append((text, LABEL2ID["CLEAN"]))
-    return records
-
-
-def load_all_data(data_dir: str) -> List[Tuple[str, int]]:
-    data_dir = Path(data_dir)
-    all_records: List[Tuple[str, int]] = []
-
-    mutation_files = [
-        (data_dir / "mutations/humanEval_lv_with_tests.jsonl",     "LV"),
-        (data_dir / "mutations/humanEval_SF_with_tests.jsonl",     "SF"),
-        (data_dir / "mutations/HumanEval_US_with_tests.jsonl",     "US"),
-        (data_dir / "mutations/mbpp_LV_with_tests.jsonl",          "LV"),
-        (data_dir / "mutations/mbpp_SF_with_tests.jsonl",          "SF"),
-        (data_dir / "mutations/mbpp_US_with_tests.jsonl",          "US"),
-        (data_dir / "mutations/livecodebench_LV_with_tests.jsonl", "LV"),
-        (data_dir / "mutations/livecodebench_SF_with_tests.jsonl", "SF"),
-        (data_dir / "mutations/livecodebench_US_with_tests.jsonl", "US"),
-    ]
-
-    for path, label in mutation_files:
-        if path.exists():
-            records = load_mutated(str(path), label)
-            print(f"  {path.name}: {len(records):5d} {label}")
-            all_records.extend(records)
-        else:
-            print(f"  {path.name}: not found, skipping")
-
-    clean_files = [
-        (data_dir / "datasets/humanEval/HumanEval.jsonl",                "prompt"),
-        (data_dir / "datasets/mbpp/mbpp.jsonl",                          "text"),
-        (data_dir / "datasets/livecodebench/livecodebench_public.jsonl", "prompt"),
-    ]
-
-    for path, field in clean_files:
-        if path.exists():
-            records = load_clean(str(path), field)
-            print(f"  {path.name}: {len(records):5d} CLEAN")
-            all_records.extend(records)
-        else:
-            print(f"  {path.name}: not found, skipping")
-
-    return all_records
 
 
 # ── Dataset ───────────────────────────────────────────────────────────────────
@@ -283,13 +208,13 @@ def main():
 
     # ── Load data ─────────────────────────────────────────────────────────────
     print("\nLoading data...")
-    all_records = load_all_data(args.data_dir)
-    random.shuffle(all_records)
+    all_records = load_all_data_grouped(args.data_dir)
     print(f"Total: {len(all_records)} records\n")
 
-    n_val = int(len(all_records) * args.val_split)
-    val_records   = all_records[:n_val]
-    train_records = all_records[n_val:]
+    # Problem-disjoint split: all CLEAN/LV/SF/US variants of one source problem
+    # (or of an exact-duplicate original under a different task_id) stay on the
+    # same side of the split, stratified by dataset+difficulty.
+    train_records, val_records, _, _ = problem_disjoint_split(all_records, args.val_split, args.seed)
     print(f"Train: {len(train_records)}  Val: {len(val_records)}")
 
     # ── Tokenizer + encoder ───────────────────────────────────────────────────
@@ -414,7 +339,8 @@ def main():
     # ── t-SNE / PCA ───────────────────────────────────────────────────────────
     if args.tsne:
         print("\nPreparing t-SNE/PCA on full dataset...")
-        all_ds     = PromptDataset(all_records, tokenizer, args.max_length)
+        all_tuples = [(r["text"], r["label"]) for r in all_records]
+        all_ds     = PromptDataset(all_tuples, tokenizer, args.max_length)
         all_loader = DataLoader(all_ds, batch_size=args.batch_size, shuffle=False,
                                 collate_fn=all_ds.collate_fn, num_workers=4)
         embeddings, labels_np = extract_embeddings(model, all_loader, device)

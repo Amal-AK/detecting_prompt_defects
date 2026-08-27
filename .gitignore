@@ -1,2 +1,13 @@
-# Full fine-tune model weights (too large for git)
-qwen_full_classifier_outputs/**/best_full_classifier.pt
+# Full fine-tune model weights (too large for git, ~5.8GB each)
+inference_results/qwen_full_classifier_outputs/**/best_full_classifier.pt
+
+# API keys
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# One-off verification/investigation scripts and their outputs — not part of
+# the reproducible pipeline, kept locally for reference only.
+scratch/

@@ -1,0 +1,74 @@
+
+Loading data...
+  HumanEval.jsonl:   164 CLEAN
+  mbpp.jsonl:   974 CLEAN
+  livecodebench_public.jsonl:  1055 CLEAN
+  NOTE: 4 original description(s) are exact duplicates of another task_id's description (same dataset) — merged into one group.
+  humanEval_lv_with_tests.jsonl:   163 LV
+  humanEval_SF_with_tests.jsonl:   164 SF
+  HumanEval_US_with_tests.jsonl:   160 US
+  mbpp_LV_with_tests.jsonl:   974 LV
+  mbpp_SF_with_tests.jsonl:   974 SF
+  mbpp_US_with_tests.jsonl:   974 US
+  livecodebench_LV_with_tests.jsonl:  1054 LV
+  livecodebench_SF_with_tests.jsonl:  1055 SF
+  livecodebench_US_with_tests.jsonl:  1055 US
+
+Total: 8766  |  Test split (problem-disjoint): 1752
+Test set distribution: LV=438  SF=438  US=438  CLEAN=438
+Building batch input file...
+  Written 1752 requests to updated_results/gpt_classifier_output/batch_input.jsonl
+Uploading batch input file...
+  File ID: file-HKKcdPecR74zTSs4ANjaPk
+Creating batch job...
+  Batch ID: batch_6a6e9c7bc5f08190a485f081c3a35267  Status: validating
+  Batch metadata saved to updated_results/gpt_classifier_output/batch_meta.json
+Polling batch status...
+  Status: validating  completed=0/0  failed=0
+  Status: validating  completed=0/0  failed=0
+  Status: in_progress  completed=0/1752  failed=0
+  Status: in_progress  completed=186/1752  failed=0
+  Status: in_progress  completed=484/1752  failed=0
+  Status: in_progress  completed=758/1752  failed=0
+  Status: in_progress  completed=1048/1752  failed=0
+  Status: in_progress  completed=1255/1752  failed=0
+  Status: in_progress  completed=1419/1752  failed=0
+  Status: in_progress  completed=1609/1752  failed=0
+  Status: in_progress  completed=1731/1752  failed=0
+  Status: in_progress  completed=1731/1752  failed=0
+  Status: in_progress  completed=1731/1752  failed=0
+  Status: in_progress  completed=1731/1752  failed=0
+  Status: finalizing  completed=1752/1752  failed=0
+  Status: finalizing  completed=1752/1752  failed=0
+  Status: finalizing  completed=1752/1752  failed=0
+  Status: completed  completed=1752/1752  failed=0
+Downloading batch output...
+  Saved to updated_results/gpt_classifier_output/batch_output.jsonl
+
+============================================================
+Model: gpt-5-mini
+
+MCC:        0.2942
+F1 macro:   0.4753
+F1 weighted:0.4753
+
+Classification report:
+              precision    recall  f1-score   support
+
+          LV       0.30      0.28      0.29       438
+          SF       0.87      0.70      0.78       438
+          US       0.40      0.38      0.39       438
+       CLEAN       0.39      0.52      0.44       438
+
+    accuracy                           0.47      1752
+   macro avg       0.49      0.47      0.48      1752
+weighted avg       0.49      0.47      0.48      1752
+
+Confusion matrix:
+          LV     SF     US  CLEAN
+  LV      122     15     93    208
+  SF       73    308     39     18
+  US      129     13    165    131
+  CLEAN    81     18    112    227
+
+Summary saved to updated_results/gpt_classifier_output/summary.json

@@ -1,0 +1,61 @@
+
+Loading data...
+  HumanEval.jsonl:   164 CLEAN
+  mbpp.jsonl:   974 CLEAN
+  livecodebench_public.jsonl:  1055 CLEAN
+  NOTE: 4 original description(s) are exact duplicates of another task_id's description (same dataset) — merged into one group.
+  humanEval_lv_with_tests.jsonl:   163 LV
+  humanEval_SF_with_tests.jsonl:   164 SF
+  HumanEval_US_with_tests.jsonl:   160 US
+  mbpp_LV_with_tests.jsonl:   974 LV
+  mbpp_SF_with_tests.jsonl:   974 SF
+  mbpp_US_with_tests.jsonl:   974 US
+  livecodebench_LV_with_tests.jsonl:  1054 LV
+  livecodebench_SF_with_tests.jsonl:  1055 SF
+  livecodebench_US_with_tests.jsonl:  1055 US
+
+Total: 8766  |  Test split (problem-disjoint): 1752
+Test set distribution: LV=438  SF=438  US=438  CLEAN=438
+Building batch requests...
+  Prepared 1752 requests
+Submitting batch job...
+  Batch ID: msgbatch_01VsvNajj7tDv61YfEbNqECs  Status: in_progress
+  Batch metadata saved to updated_results/claude_classifier_output/batch_meta.json
+Polling batch status...
+  Status: in_progress  processing=1752  succeeded=0  errored=0
+  Status: in_progress  processing=1752  succeeded=0  errored=0
+  Status: in_progress  processing=1752  succeeded=0  errored=0
+  Status: ended  processing=0  succeeded=1752  errored=0
+  Done: succeeded=1752  errored=0  canceled=0  expired=0
+Collecting results...
+  Results saved to updated_results/claude_classifier_output/batch_output.jsonl
+
+WARNING: 10 unparseable predictions excluded from metrics.
+
+============================================================
+Model: claude-sonnet-4-5
+
+MCC:        0.2379
+F1 macro:   0.4091
+F1 weighted:0.4083
+
+Classification report:
+              precision    recall  f1-score   support
+
+          LV       0.28      0.32      0.30       436
+          SF       0.95      0.51      0.66       431
+          US       0.40      0.14      0.20       437
+       CLEAN       0.35      0.70      0.47       438
+
+    accuracy                           0.42      1742
+   macro avg       0.50      0.42      0.41      1742
+weighted avg       0.50      0.42      0.41      1742
+
+Confusion matrix:
+          LV     SF     US  CLEAN
+  LV      139      3     28    266
+  SF      146    219     11     55
+  US      135      4     60    238
+  CLEAN    77      4     50    307
+
+Summary saved to updated_results/claude_classifier_output/summary.json
